@@ -4,7 +4,7 @@ Thank you for testing PartsLogger!
 
 ## Android: get the newest test version
 
-### [➡️ Tap here to download the newest Android test version (V5.5)](https://expo.dev/accounts/akw-international-llc/projects/partslogger-app/builds/a69ab904-473f-4984-80e5-c5deca527dad)
+### [➡️ Tap here to download the newest Android test version (V5.6)](https://expo.dev/accounts/akw-international-llc/projects/partslogger-app/builds/4edfab7b-3217-4170-be78-891c91040e06)
 
 On that page, tap **Install**. Your information stays on your phone.
 
